@@ -1349,7 +1349,3 @@ input, select, textarea {
 				}
 
 		}
-
-#viewer .slide:first-child .image {
-    background-position: center center !important;
-}
