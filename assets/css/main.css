@@ -986,6 +986,8 @@ input, select, textarea {
 				position: relative;
 				border: 0;
 				outline: 0;
+				aspect-ratio: 4 / 3;
+    			overflow: hidden;
 			}
 
 				#thumbnails article .thumbnail img {
