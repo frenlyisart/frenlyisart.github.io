@@ -984,10 +984,12 @@ input, select, textarea {
 				-webkit-tap-highlight-color: rgba(0, 0, 0, 0);
 				display: block;
 				position: relative;
-				border: 0;
+				border: 2px solid #000;
 				outline: 0;
 				aspect-ratio: 4 / 3;
     			overflow: hidden;
+				box-sizing: border-box;
+    			margin: 3px;
 			}
 
 				#thumbnails article .thumbnail img {
