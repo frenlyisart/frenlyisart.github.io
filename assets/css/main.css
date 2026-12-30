@@ -1113,7 +1113,7 @@ input, select, textarea {
 		height: 100%;
 		left: 0;
 
-		background-image: url("../images/backgrounds/viewback.jpg");
+		background-image: url("../../images/backgrounds/viewback.jpg");
     	background-size: cover;
     	background-position: center;
     	background-repeat: no-repeat;
