@@ -1112,6 +1112,11 @@ input, select, textarea {
 		width: calc(100% - 22.5em);
 		height: 100%;
 		left: 0;
+
+		background-image: url("../images/backgrounds/viewback.jpg");
+    	background-size: cover;
+    	background-position: center;
+    	background-repeat: no-repeat;
 	}
 
 		#viewer .inner {
